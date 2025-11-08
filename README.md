@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # For My Kuchupuchu ✨
 
 A beautiful, interactive website with 6 pages dedicated to someone special.
@@ -117,3 +118,6 @@ Made with love, CSS animations, and lots of emojis! ✨
 ---
 
 **Note**: This is a client-side only website. All features work locally without a server.
+=======
+# foryou
+>>>>>>> 291c652bab8bce9fa75fe0fb0521a8b3e611caea
